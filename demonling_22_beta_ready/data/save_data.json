@@ -1,0 +1,197 @@
+{
+    "player": {
+        "name": "Demonling",
+        "level": 4,
+        "experience": 69,
+        "experience_to_next": 72,
+        "health": 25,
+        "max_health": 25,
+        "attack": 4,
+        "defense": 4,
+        "magic": 4,
+        "energy": 2,
+        "max_energy": 10,
+        "energy_regen_rate": 1,
+        "last_energy_update": 1754254682.2320168,
+        "gold": 100,
+        "soul_shards": 9,
+        "title": "Demonling Warrior",
+        "abilities": [],
+        "milestones_achieved": [
+            0,
+            1
+        ],
+        "total_experience_gained": 300,
+        "evolution_data": {
+            "evolution_position": [
+                6,
+                6
+            ],
+            "unlocked_tiles": [
+                [
+                    6,
+                    6
+                ]
+            ],
+            "available_tiles": [
+                [
+                    6,
+                    7
+                ],
+                [
+                    7,
+                    6
+                ],
+                [
+                    5,
+                    6
+                ],
+                [
+                    6,
+                    5
+                ]
+            ],
+            "abilities": [],
+            "traits": [],
+            "evolution_points": 4
+        },
+        "inventory_data": {
+            "items": [
+                {
+                    "item_id": "health_potion",
+                    "name": "Health Potion",
+                    "type": "consumable",
+                    "description": "Restores 50 health points",
+                    "effect": "heal",
+                    "value": 50,
+                    "price": 25,
+                    "sprite": "health_potion.png",
+                    "stackable": true,
+                    "quantity": 1,
+                    "last_used": 0,
+                    "cooldown": 0
+                },
+                {
+                    "item_id": "herb",
+                    "name": "Healing Herb",
+                    "type": "consumable",
+                    "description": "Restores 25 health points",
+                    "effect": "heal",
+                    "value": 25,
+                    "price": 15,
+                    "sprite": "herb.png",
+                    "stackable": true,
+                    "quantity": 11,
+                    "last_used": 0,
+                    "cooldown": 0
+                }
+            ],
+            "max_slots": 20
+        },
+        "combat_items": [],
+        "equipped_abilities": [],
+        "max_ability_slots": 3,
+        "current_mana": 40,
+        "max_mana": 40,
+        "mana_regen_per_turn": 2,
+        "ability_cooldowns": {},
+        "ability_mana_costs": {
+            "Arcane Claw": 3,
+            "Retribution Sigil": 4,
+            "Fury Strike": 10,
+            "Heal": 5,
+            "Arcane Shot": 4,
+            "Blood Strike": 1,
+            "Counter Shield": 10,
+            "Power Attack": 3,
+            "Demon Wave": 12,
+            "Poison Strike": 6,
+            "Stun Strike": 8,
+            "Weaken Strike": 5,
+            "Vulnerable Strike": 5,
+            "Regeneration Aura": 7
+        },
+        "ability_cooldown_rounds": {
+            "Arcane Claw": 2,
+            "Retribution Sigil": 3,
+            "Fury Strike": 3,
+            "Heal": 4,
+            "Arcane Shot": 2,
+            "Blood Strike": 0,
+            "Counter Shield": 3,
+            "Power Attack": 3,
+            "Demon Wave": 4,
+            "Poison Strike": 3,
+            "Stun Strike": 4,
+            "Weaken Strike": 2,
+            "Vulnerable Strike": 2,
+            "Regeneration Aura": 5
+        },
+        "combat_abilities": [],
+        "minions": [
+            {
+                "id": "goblin_1",
+                "type": "goblin",
+                "name": "NogTooth",
+                "level": 1,
+                "current_hp": 12,
+                "max_hp": 12,
+                "attack": 4,
+                "defense": 1,
+                "magic": 0,
+                "is_alive": true,
+                "is_equipped": true,
+                "abilities": [
+                    "Goblin Rush",
+                    "Goblin Swarm"
+                ],
+                "experience": 0,
+                "experience_to_next": 25,
+                "total_experience_gained": 0,
+                "combats_participated": 1,
+                "enemies_defeated": 0
+            }
+        ],
+        "equipped_minions": [
+            "goblin_1"
+        ],
+        "max_minion_slots": 2,
+        "status_conditions": {},
+        "combat_abilities_tutorial_shown": true,
+        "quest_board_tutorial_shown": true,
+        "goblin_king_intro_shown": true
+    },
+    "quest_system": {
+        "completed_quests": [
+            "quest_training_1",
+            "quest_forest_1",
+            "quest_forest_2",
+            "quest_forest_3",
+            "quest_goblin_1",
+            "quest_goblin_2",
+            "quest_goblin_3"
+        ],
+        "current_quest_chain": "goblin_gambit_chain",
+        "quest_progress": {},
+        "tutorial_completed": true,
+        "tutorial_step": 2,
+        "active_quest": {
+            "id": "quest_goblin_3",
+            "name": "The Goblin King",
+            "description": "Challenge the mighty Goblin King in his throne room",
+            "energy_cost": 4,
+            "enemy": "goblin_king",
+            "rewards": {
+                "xp": 60,
+                "gold": 25,
+                "soul_shards": 3,
+                "items": {
+                    "herb": 4
+                },
+                "special_reward": "goblin_minion"
+            },
+            "chain_id": "goblin_gambit_chain",
+            "is_repeatable": true
+        }
+    }
+}

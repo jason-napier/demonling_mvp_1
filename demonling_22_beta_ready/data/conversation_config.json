@@ -1,0 +1,455 @@
+{
+  "character_images": {
+    "Demon Master": "assets/images/demongirl/demongirl_intro.png",
+    "Goblin King": "assets/images/creatures/goblin_king.png",
+    "Player": "assets/images/demongirl/demongirl_ready.png",
+    "Demonling": "assets/images/demongirl/demongirl_happy.png",
+    "Narrator": ""
+  },
+  "conversations": {
+    "welcome_to_underworld": {
+      "title": "Welcome to the Underworld",
+      "default_character": "Demonling",
+      "messages": [
+        {
+          "speaker": "Demonling",
+          "title": "Future Demon Queen",
+          "text": "Alright! This is it! I'm ready to be the Demon Queen! I'll be the Ruler of All!",
+          "character_image": "assets/images/demongirl/demongirl_intro_excitment.png"
+        },
+        {
+          "speaker": "Narrator",
+          "title": "Disembodied Voice",
+          "text": "But you have Nothing: No Castle, No Dungeon, No Minions. You don't even have a level!",
+          "character_image": ""
+        },
+        {
+          "speaker": "Demonling",
+          "title": "Future Demon Queen",
+          "text": "What?!?!?",
+          "character_image": "assets/images/demongirl/demongirl_surprise.png"
+        },
+        {
+          "speaker": "Demonling",
+          "title": "Future Demon Queen",
+          "text": "How do I get a level?",
+          "character_image": "assets/images/demongirl/demongirl_nervous.png"
+        },
+        {
+          "speaker": "Narrator",
+          "title": "Disembodied Voice",
+          "text": "First, you have to get experience, or XP. You can get XP by going on quests.",
+          "character_image": ""
+        },
+        {
+          "speaker": "Demonling",
+          "title": "Future Demon Queen",
+          "text": "Alright. I will go on quests then! Show me a quest.",
+          "character_image": "assets/images/demongirl/demongirl_happy.png"
+        },
+        {
+          "speaker": "Narrator",
+          "title": "Disembodied Voice",
+          "text": "Click on \"Quest Board\" and it will show you all of your available quests.",
+          "character_image": ""
+        },
+        {
+          "speaker": "Demonling",
+          "title": "Future Demon Queen",
+          "text": "Alright! Let's go!",
+          "character_image": "assets/images/demongirl/demongirl_intro_excitment.png"
+        }
+      ]
+    },
+    "first_steps_intro": {
+      "title": "First Steps",
+      "default_character": "Demonling",
+      "messages": [
+        {
+          "speaker": "Demonling",
+          "title": "Future Demon Queen",
+          "text": "A quest? This will be easy.",
+          "character_image": "assets/images/demongirl/demongirl_smug.png"
+        },
+        {
+          "speaker": "Narrator",
+          "title": "Disembodied Voice",
+          "text": "Remember, to start a quest, you must spend energy. You have a limited amount of energy. Energy will slowly replenish over time.",
+          "character_image": ""
+        },
+        {
+          "speaker": "Demonling",
+          "title": "Future Demon Queen",
+          "text": "As I said: easy.",
+          "character_image": "assets/images/demongirl/demongirl_smug.png"
+        },
+        {
+          "speaker": "Narrator",
+          "title": "Disembodied Voice",
+          "text": "Alright, here's your XP.",
+          "character_image": ""
+        }
+      ]
+    },
+    "first_blood_intro": {
+      "title": "First Blood",
+      "default_character": "Demonling",
+      "messages": [
+        {
+          "speaker": "Demonling",
+          "title": "Future Demon Queen",
+          "text": "I'm really good at this quest thing! I'll be Demon Queen in no time!",
+          "character_image": "assets/images/demongirl/demongirl_intro_excitment.png"
+        },
+        {
+          "speaker": "Narrator",
+          "title": "Disembodied Voice",
+          "text": "Be careful: most quests require you to battle monsters.",
+          "character_image": ""
+        },
+        {
+          "speaker": "Demonling",
+          "title": "Future Demon Queen",
+          "text": "MONSTERS?!? How do I battle a monster?",
+          "character_image": "assets/images/demongirl/demongirl_nervous.png"
+        },
+        {
+          "speaker": "Narrator",
+          "title": "Disembodied Voice",
+          "text": "Don't worry; it'll be \"easy\". Look! There's a small rat. Why don't you try battling it?",
+          "character_image": ""
+        },
+        {
+          "speaker": "Demonling",
+          "title": "Future Demon Queen",
+          "text": "Okay, sure.",
+          "character_image": "assets/images/demongirl/demongirl_nervous.png"
+        },
+        {
+          "speaker": "Narrator",
+          "title": "Disembodied Voice",
+          "text": "You will be taken to the combat screen. You may see lots of options, but for now, focus on clicking the red button labeled \"Attack\". After you win, you will need to hit the red button at the bottom that reads End Combat. Good luck!",
+          "character_image": ""
+        }
+      ]
+    },
+    "first_blood_victory": {
+      "title": "First Blood Victory",
+      "default_character": "Demonling",
+      "messages": [
+        {
+          "speaker": "Demonling",
+          "title": "Future Demon Queen",
+          "text": "I showed that rat who's boss.",
+          "character_image": "assets/images/demongirl/demongirl_cheer.png"
+        },
+        {
+          "speaker": "Narrator",
+          "title": "Disembodied Voice",
+          "text": "Well done. Congratulations! That battle gave you enough XP to earn your first level.",
+          "character_image": ""
+        },
+        {
+          "speaker": "Demonling",
+          "title": "Future Demon Queen",
+          "text": "Alright! Now that I have a level, I will be Demon Queen in no time.",
+          "character_image": "assets/images/demongirl/demongirl_intro_excitment.png"
+        },
+        {
+          "speaker": "Narrator",
+          "title": "Disembodied Voice",
+          "text": "Yes. Yes. There will be a lot of things to learn as you become Demon Queen.",
+          "character_image": ""
+        },
+        {
+          "speaker": "Narrator",
+          "title": "Disembodied Voice",
+          "text": "When you go to the home page, you will see a button labeled \"Character Page\". There you can track your progress.",
+          "character_image": ""
+        }
+      ]
+    },
+    "quest_board_tutorial_complete": {
+      "title": "Quest Board Tutorial Complete",
+      "default_character": "Demonling",
+      "messages": [
+        {
+          "speaker": "Demonling",
+          "title": "Future Demon Queen",
+          "text": "Now that I have my first level. Time to take on some quests!",
+          "character_image": "assets/images/demongirl/demongirl_intro_excitment.png"
+        },
+        {
+          "speaker": "Narrator",
+          "title": "Disembodied Voice",
+          "text": "You now have more quests available. Don't rush. There are lots of dangerous things out there. You can practice on the training dummy to get some experience.",
+          "character_image": ""
+        },
+        {
+          "speaker": "Narrator",
+          "title": "Disembodied Voice",
+          "text": "You may also be able to find some small woodland creatures to challenge. If a challenge is too difficult, you can always redo some previous quests to gain more experience.",
+          "character_image": ""
+        }
+      ]
+    },
+    "goblin_king_intro": {
+      "title": "The Goblin King",
+      "default_character": "Goblin King",
+      "messages": [
+        {
+          "speaker": "Goblin King",
+          "title": "Ruler of the Goblin Horde",
+          "text": "You dare to challenge me in my own throne room? I am the mighty Goblin King!",
+          "character_image": "assets/images/creatures/goblin_king.png"
+        },
+        {
+          "speaker": "Goblin King",
+          "title": "Ruler of the Goblin Horde",
+          "text": "My goblins have fallen before you, but I am not so easily defeated. Prepare yourself for a true test of strength!",
+          "character_image": "assets/images/creatures/goblin_king.png"
+        },
+        {
+          "speaker": "Narrator",
+          "title": "Disembodied Voice",
+          "text": "This is the Goblin King. He has been waiting for someone like you to come along.",
+          "character_image": ""
+        },
+        {
+          "speaker": "Narrator",
+          "title": "Disembodied Voice",
+          "text": "This is your first Boss battle. You will need to defeat Bosses to prove your worth as Demon Queen.",
+          "character_image": ""
+        },
+        {
+          "speaker": "Narrator",
+          "title": "Disembodied Voice",
+          "text": "Boss battles are different from regular battles. They last longer and they give you more experience than normal enemies.",
+          "character_image": ""
+        },
+        {
+          "speaker": "Narrator",
+          "title": "Disembodied Voice",
+          "text": "He may be tougher than a regular goblin, but if you use strategy you can win. Good luck!",
+          "character_image": ""
+        }
+      ]
+    },
+    "level_2_celebration": {
+      "title": "Level 2 Celebration",
+      "default_character": "Demonling",
+      "messages": [
+        {
+          "speaker": "Demonling",
+          "title": "Future Demon Queen",
+          "text": "Did I hear something? What's this strange feeling?",
+          "character_image": "assets/images/demongirl/demongirl_surprise.png"
+        },
+        {
+          "speaker": "Narrator",
+          "title": "Disembodied Voice",
+          "text": "Congratulations! You just reached level 2.",
+          "character_image": ""
+        },
+        {
+          "speaker": "Demonling",
+          "title": "Future Demon Queen",
+          "text": "I did? What does that mean?",
+          "character_image": "assets/images/demongirl/demongirl_surprise.png"
+        },
+        {
+          "speaker": "Narrator",
+          "title": "Disembodied Voice",
+          "text": "Whenever you level-up, your stats (Attack, Defense, Magic, and Health) all increase. You also gain an evolution point.",
+          "character_image": ""
+        },
+        {
+          "speaker": "Narrator",
+          "title": "Disembodied Voice",
+          "text": "When you are on the home page, go to the button labeled \"Character Page\".",
+          "character_image": ""
+        },
+        {
+          "speaker": "Narrator",
+          "title": "Disembodied Voice",
+          "text": "On that page you will see your current stats displayed. You'll also see a button labeled \"Evolution Grid\". Click on that button.",
+          "character_image": ""
+        },
+        {
+          "speaker": "Demonling",
+          "title": "Future Demon Queen",
+          "text": "What is this? There are so many buttons.",
+          "character_image": "assets/images/demongirl/demongirl_happy.png"
+        },
+        {
+          "speaker": "Narrator",
+          "title": "Disembodied Voice",
+          "text": "When you click a button, you will unlock a new ability. Learning a new ability will also open up more options.",
+          "character_image": ""
+        },
+        {
+          "speaker": "Demonling",
+          "title": "Future Demon Queen",
+          "text": "What do they do?",
+          "character_image": "assets/images/demongirl/demongirl_happy.png"
+        },
+        {
+          "speaker": "Narrator",
+          "title": "Disembodied Voice",
+          "text": "Some will give you boosts to your stats. Some will unlock new abilities for you. When you unlock a new ability, you can return to your character page.",
+          "character_image": ""
+        },
+        {
+          "speaker": "Narrator",
+          "title": "Disembodied Voice",
+          "text": "On your character page, you may see the new ability listed. If you click on it, you can equip it to use in battle. Make sure it is highlighted green, or else it's not equipped.",
+          "character_image": ""
+        },
+        {
+          "speaker": "Demonling",
+          "title": "Future Demon Queen",
+          "text": "What if I choose the wrong ability?",
+          "character_image": "assets/images/demongirl/demongirl_nervous.png"
+        },
+        {
+          "speaker": "Narrator",
+          "title": "Disembodied Voice",
+          "text": "Don't worry, there is a red button in the lower left corner that says \"Reset Grid\". Click that and you can reassign your evolution points.",
+          "character_image": ""
+        },
+        {
+          "speaker": "Narrator",
+          "title": "Disembodied Voice",
+          "text": "So experiment! Go be the best Demon Queen you can be!",
+          "character_image": ""
+        }
+      ]
+    },
+    "combat_abilities_tutorial": {
+      "title": "Combat Abilities Tutorial",
+      "default_character": "Demonling",
+      "messages": [
+        {
+          "speaker": "Narrator",
+          "title": "Disembodied Voice",
+          "text": "Some abilities are combat abilities. You can use these in battle by equipping them.",
+          "character_image": ""
+        },
+        {
+          "speaker": "Narrator",
+          "title": "Disembodied Voice",
+          "text": "Go to the Player Page. There you will see a section labeled \"Combat Abilities\". All of your available combat abilities are listed there.",
+          "character_image": ""
+        },
+        {
+          "speaker": "Narrator",
+          "title": "Disembodied Voice",
+          "text": "You may choose up to three to use in battle by selecting them. An equipped combat ability will be highlighted green. Make sure you equip your combat abilities before going into battle.",
+          "character_image": ""
+        },
+        {
+          "speaker": "Demonling",
+          "title": "Future Demon Queen",
+          "text": "Now that I have these abilities, I'll be unstoppable!",
+          "character_image": "assets/images/demongirl/demongirl_cheer.png"
+        },
+        {
+          "speaker": "Demonling",
+          "title": "Future Demon Queen",
+          "text": "Wait, how do I use them in combat?",
+          "character_image": "assets/images/demongirl/demongirl_nervous.png"
+        },
+        {
+          "speaker": "Narrator",
+          "title": "Disembodied Voice",
+          "text": "Your equipped combat abilities will appear in purple buttons to the left. When you select an ability, it may ask for you to select a target.",
+          "character_image": ""
+        },
+        {
+          "speaker": "Demonling",
+          "title": "Future Demon Queen",
+          "text": "Alright! Here come the endless fire blasts!",
+          "character_image": "assets/images/demongirl/demongirl_cheer.png"
+        },
+        {
+          "speaker": "Narrator",
+          "title": "Disembodied Voice",
+          "text": "Not quite. When you activate an ability, it will cost mana. You have a limited amount for each combat. Your mana will go up when you gain more points in Magic.",
+          "character_image": ""
+        },
+        {
+          "speaker": "Narrator",
+          "title": "Disembodied Voice",
+          "text": "Most abilities also have a cooldown timer. After you use the ability, you will need to wait a certain number of rounds in order to use it again.",
+          "character_image": ""
+        },
+        {
+          "speaker": "Narrator",
+          "title": "Disembodied Voice",
+          "text": "You will need to plan your actions strategically.",
+          "character_image": ""
+        },
+        {
+          "speaker": "Demonling",
+          "title": "Future Demon Queen",
+          "text": "Easy! 'My third middle name is 'strategically'.",
+          "character_image": "assets/images/demongirl/demongirl_smug.png"
+        }
+      ]
+    },
+    "no_minions": {
+      "title": "No Minions",
+      "default_character": "Demonling",
+      "messages": [
+        {
+          "speaker": "Demonling",
+          "title": "Future Demon Queen",
+          "text": "Come forth my legion! Let's march out and conquer.",
+          "character_image": "assets/images/demongirl/demongirl_cheer.png"
+        },
+        {
+          "speaker": "Narrator",
+          "title": "Disembodied Voice",
+          "text": "What are you doing?",
+          "character_image": ""
+        },
+        {
+          "speaker": "Demonling",
+          "title": "Future Demon Queen",
+          "text": "I'm commanding my legion of minions. Every demon ruler needs hoards of minions",
+          "character_image": "assets/images/demongirl/demongirl_happy.png"
+        },
+        {
+          "speaker": "Narrator",
+          "title": "Disembodied Voice",
+          "text": "But you don't have any minions.",
+          "character_image": ""
+        },
+        {
+          "speaker": "Demonling",
+          "title": "Future Demon Queen",
+          "text": "What?",
+          "character_image": "assets/images/demongirl/demongirl_surprise.png"
+        },
+        {
+          "speaker": "Narrator",
+          "title": "Disembodied Voice",
+          "text": "Remember the whole you've got nothing part?",
+          "character_image": ""
+        },
+        {
+          "speaker": "Narrator",
+          "title": "Disembodied Voice",
+          "text": "You can't manage minions you don't have. If you keep on questing, maybe one day you'll find one.",
+          "character_image": ""
+        },
+        {
+          "speaker": "Demonling",
+          "title": "Future Demon Queen",
+          "text": "No worries! I know my minions are out there somewhere.",
+          "character_image": "assets/images/demongirl/demongirl_cheer.png"
+        }
+      ]
+    }
+  }
+} 

@@ -1,0 +1,23 @@
+# Requirements for Demonling RPG Game
+# This file lists all the Python packages needed to run the game
+
+# Kivy - The main GUI framework for creating mobile applications
+kivy>=2.2.0
+
+# KivyMD - Material Design components for Kivy (optional but recommended for better UI)
+kivymd>=1.1.0
+
+# Pillow - For image processing and manipulation
+Pillow>=9.0.0
+
+# NumPy - For mathematical operations and array handling
+numpy>=1.21.0
+
+# JSON - Built into Python, but listed for documentation
+# No installation needed for json module
+
+# Random - Built into Python, but listed for documentation  
+# No installation needed for random module
+
+# Time - Built into Python, but listed for documentation
+# No installation needed for time module 

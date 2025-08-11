@@ -1,0 +1,583 @@
+{
+    "game_settings": {
+        "title": "Demonling RPG",
+        "version": "1.0.0",
+        "author": "Beginner Developer",
+        "window_size": {
+            "width": 400,
+            "height": 600
+        },
+        "fullscreen": false,
+        "vsync": true,
+        "fps": 60
+    },
+    "player_settings": {
+        "starting_level": 0,
+        "starting_health": 50,
+        "starting_attack": 0,
+        "starting_defense": 3,
+            "starting_agility": 4,
+    "starting_gold": 0,
+        "starting_energy": 10,
+        "max_energy": 10,
+        "energy_regen_rate": 1,
+        "experience_base": 50,
+        "experience_multiplier": 1.1
+    },
+    "combat_settings": {
+        "damage_variance": 0.2,
+        "critical_hit_chance": 0.1,
+        "critical_hit_multiplier": 2.0,
+        "defense_reduction": 0.5,
+        "minimum_damage": 1
+    },
+    "quest_chains": {
+        "tutorial_chain": {
+            "name": "Tutorial - Rise from Nothing",
+            "description": "Learn the basics of being a demonling",
+            "quests": [
+
+                {
+                    "id": "tutorial_2",
+                    "name": "First Steps",
+                    "description": "Learn about energy and how to start quests",
+                    "energy_cost": 1,
+                    "enemy": "none",
+                    "tutorial_step": 0,
+                    "rewards": {
+                        "xp": 25,
+                        "gold": 5,
+                        "soul_shards": 0
+                    }
+                },
+                {
+                    "id": "tutorial_3",
+                    "name": "First Blood",
+                    "description": "Prove your worth by defeating a weak creature",
+                    "energy_cost": 1,
+                    "enemy": "baby_rat",
+                    "tutorial_step": 1,
+                    "rewards": {
+                        "xp": 25,
+                        "gold": 10,
+                        "soul_shards": 1,
+                        "items": {
+                            "health_potion": 1
+                        }
+                    }
+                }
+            ]
+        },
+        "training_chain": {
+            "name": "Training Grounds",
+            "description": "Practice your combat skills against training dummies",
+            "unlock_requirement": "Level 1",
+            "quests": [
+                {
+                    "id": "quest_training_1",
+                    "name": "Basic Training",
+                    "description": "Practice against a training dummy",
+                    "energy_cost": 1,
+                    "enemy": "training_dummy",
+                    "rewards": {
+                        "xp": 20,
+                        "gold": 5,
+                        "soul_shards": 0
+                    }
+                }
+            ]
+        },
+
+
+        "forest_critters_chain": {
+            "name": "Forest Critters",
+            "description": "Explore the forest and encounter harmless woodland creatures",
+            "unlock_requirement": "Level 1",
+            "quests": [
+                {
+                    "id": "quest_forest_1",
+                    "name": "Curious Squirrel",
+                    "description": "A baby squirrel approaches you curiously",
+                    "energy_cost": 1,
+                    "enemy": "baby_squirrel",
+                    "rewards": {
+                        "xp": 20,
+                        "gold": 3,
+                        "soul_shards": 0
+                    }
+                },
+                {
+                    "id": "quest_forest_2",
+                    "name": "Mysterious Mushroom",
+                    "description": "A tiny mushroom creature has awakened",
+                    "energy_cost": 1,
+                    "enemy": "tiny_mushroom",
+                    "rewards": {
+                        "xp": 20,
+                        "gold": 4,
+                        "soul_shards": 0
+                    }
+                },
+                {
+                    "id": "quest_forest_3",
+                    "name": "Forest Friends",
+                    "description": "Both creatures have gathered together",
+                    "energy_cost": 2,
+                    "enemy": "baby_squirrel",
+                    "rewards": {
+                        "xp": 25,
+                        "gold": 6,
+                        "soul_shards": 1
+                    }
+                }
+            ]
+        },
+        "goblin_gambit_chain": {
+            "name": "Goblin Gambit",
+            "description": "Face the cunning goblins in their territory",
+            "unlock_requirement": "Complete forest_critters_chain",
+            "quests": [
+                {
+                    "id": "quest_goblin_1",
+                    "name": "Goblin Scout",
+                    "description": "Encounter a lone goblin scout in the wilderness",
+                    "energy_cost": 2,
+                    "enemy": "goblin",
+                    "rewards": {
+                        "xp": 30,
+                        "gold": 12,
+                        "soul_shards": 1,
+                        "items": {
+                            "herb": 2
+                        }
+                    }
+                },
+                {
+                    "id": "quest_goblin_2",
+                    "name": "Double Trouble",
+                    "description": "Face two goblins working together",
+                    "energy_cost": 3,
+                    "enemy": "goblin",
+                    "enemy_count": 2,
+                    "rewards": {
+                        "xp": 45,
+                        "gold": 18,
+                        "soul_shards": 2,
+                        "items": {
+                            "herb": 3
+                        }
+                    }
+                },
+                {
+                    "id": "quest_goblin_3",
+                    "name": "The Goblin King",
+                    "description": "Challenge the mighty Goblin King in his throne room",
+                    "energy_cost": 4,
+                    "enemy": "goblin_king",
+                    "rewards": {
+                        "xp": 60,
+                        "gold": 25,
+                        "soul_shards": 3,
+                        "items": {
+                            "herb": 4
+                        },
+                        "special_reward": "goblin_minion"
+                    }
+                }
+            ]
+        }
+    },
+    "enemies": {
+        "baby_rat": {
+            "name": "Baby Rat",
+            "level": 0,
+            "health": 1,
+            "mana": 0,
+            "strength": 0,
+            "defense": 0,
+            "magic": 0,
+            "magic_defense": 0,
+            "speed": 3,
+            "experience_reward": 10,
+            "gold_reward": 2,
+            "sprite": "baby_rat.png"
+        },
+        "training_dummy": {
+            "name": "Training Dummy",
+            "level": 0,
+            "health": 5,
+            "mana": 0,
+            "strength": 0,
+            "defense": 0,
+            "magic": 0,
+            "magic_defense": 0,
+            "speed": 1,
+            "experience_reward": 20,
+            "gold_reward": 2,
+            "sprite": "training_dummy.png"
+        },
+        "goblin": {
+            "name": "Goblin",
+            "level": 3,
+            "health": 12,
+            "mana": 0,
+            "strength": 5,
+            "defense": 1,
+            "magic": 0,
+            "magic_defense": 1,
+            "speed": 5,
+            "experience_reward": 30,
+            "gold_reward": 12,
+            "sprite": "goblin.png"
+        },
+        "goblin_king": {
+            "name": "Goblin King",
+            "level": 5,
+            "health": 35,
+            "mana": 20,
+            "strength": 9,
+            "defense": 3,
+            "magic": 5,
+            "magic_defense": 2,
+            "speed": 6,
+            "experience_reward": 80,
+            "gold_reward": 35,
+            "sprite": "goblin_king.png"
+        },
+        "rat": {
+            "name": "Giant Rat",
+            "level": 1,
+            "health": 20,
+            "mana": 0,
+            "strength": 6,
+            "defense": 2,
+            "magic": 0,
+            "magic_defense": 1,
+            "speed": 8,
+            "experience_reward": 15,
+            "gold_reward": 5,
+            "sprite": "rat.png"
+        },
+        "wolf": {
+            "name": "Wolf",
+            "level": 2,
+            "health": 45,
+            "mana": 0,
+            "strength": 12,
+            "defense": 4,
+            "magic": 0,
+            "magic_defense": 2,
+            "speed": 9,
+            "experience_reward": 40,
+            "gold_reward": 15,
+            "sprite": "wolf.png"
+        },
+        "bandit": {
+            "name": "Bandit",
+            "level": 3,
+            "health": 60,
+            "mana": 20,
+            "strength": 15,
+            "defense": 6,
+            "magic": 5,
+            "magic_defense": 3,
+            "speed": 7,
+            "experience_reward": 60,
+            "gold_reward": 25,
+            "sprite": "bandit.png"
+        },
+        "bat": {
+            "name": "Vampire Bat",
+            "level": 4,
+            "health": 35,
+            "mana": 30,
+            "strength": 10,
+            "defense": 3,
+            "magic": 12,
+            "magic_defense": 5,
+            "speed": 12,
+            "experience_reward": 50,
+            "gold_reward": 20,
+            "sprite": "bat.png"
+        },
+        "skeleton": {
+            "name": "Skeleton Warrior",
+            "level": 5,
+            "health": 80,
+            "mana": 0,
+            "strength": 18,
+            "defense": 8,
+            "magic": 0,
+            "magic_defense": 4,
+            "speed": 6,
+            "experience_reward": 80,
+            "gold_reward": 35,
+            "sprite": "skeleton.png"
+        },
+        "dark_elf": {
+            "name": "Dark Elf",
+            "level": 6,
+            "health": 70,
+            "mana": 40,
+            "strength": 16,
+            "defense": 7,
+            "magic": 15,
+            "magic_defense": 8,
+            "speed": 10,
+            "experience_reward": 90,
+            "gold_reward": 45,
+            "sprite": "dark_elf.png"
+        },
+        "frost_giant": {
+            "name": "Frost Giant",
+            "level": 8,
+            "health": 120,
+            "mana": 20,
+            "strength": 25,
+            "defense": 12,
+            "magic": 8,
+            "magic_defense": 6,
+            "speed": 4,
+            "experience_reward": 120,
+            "gold_reward": 70,
+            "sprite": "frost_giant.png"
+        },
+        "young_dragon": {
+            "name": "Young Dragon",
+            "level": 10,
+            "health": 150,
+            "mana": 60,
+            "strength": 30,
+            "defense": 15,
+            "magic": 20,
+            "magic_defense": 12,
+            "speed": 8,
+            "experience_reward": 200,
+            "gold_reward": 120,
+            "sprite": "young_dragon.png"
+        },
+        "baby_squirrel": {
+            "name": "Baby Squirrel",
+            "level": 1,
+            "health": 10,
+            "mana": 0,
+            "strength": 1,
+            "defense": 1,
+            "magic": 0,
+            "magic_defense": 0,
+            "speed": 5,
+            "experience_reward": 20,
+            "gold_reward": 3,
+            "sprite": "baby_squirrel.png"
+        },
+        "tiny_mushroom": {
+            "name": "Tiny Mushroom",
+            "level": 1,
+            "health": 10,
+            "mana": 0,
+            "strength": 1,
+            "defense": 1,
+            "magic": 0,
+            "magic_defense": 0,
+            "speed": 3,
+            "experience_reward": 20,
+            "gold_reward": 4,
+            "sprite": "tiny_mushroom.png"
+        }
+    },
+    "items": {
+        "health_potion": {
+            "name": "Health Potion",
+            "type": "consumable",
+            "description": "Restores 50 health points",
+            "effect": "heal",
+            "value": 50,
+            "price": 25,
+            "sprite": "health_potion.png"
+        },
+        "mana_potion": {
+            "name": "Mana Potion",
+            "type": "consumable",
+            "description": "Restores 30 mana points",
+            "effect": "restore_mana",
+            "value": 30,
+            "price": 20,
+            "sprite": "mana_potion.png"
+        },
+        "herb": {
+            "name": "Healing Herb",
+            "type": "consumable",
+            "description": "Restores 25 health points",
+            "effect": "heal",
+            "value": 25,
+            "price": 15,
+            "sprite": "herb.png"
+        },
+        "gold_coin": {
+            "name": "Gold Coin",
+            "type": "currency",
+            "description": "A valuable gold coin",
+            "effect": "add_gold",
+            "value": 10,
+            "price": 10,
+            "sprite": "gold_coin.png"
+        },
+        "treasure_chest": {
+            "name": "Treasure Chest",
+            "type": "container",
+            "description": "A mysterious treasure chest",
+            "effect": "random_reward",
+            "value": 0,
+            "price": 0,
+            "sprite": "treasure_chest.png"
+        },
+        "magic_scroll": {
+            "name": "Magic Scroll",
+            "type": "consumable",
+            "description": "Teaches a new spell",
+            "effect": "learn_spell",
+            "value": 0,
+            "price": 100,
+            "sprite": "magic_scroll.png"
+        },
+        "poison_vial": {
+            "name": "Poison Vial",
+            "type": "consumable",
+            "description": "Inflicts poison status (damage over time)",
+            "effect": "apply_status",
+            "value": "POISON",
+            "price": 0,
+            "sprite": "poison_vial.png"
+        },
+        "blood_dagger": {
+            "name": "Blood Dagger",
+            "type": "consumable",
+            "description": "Inflicts bleeding status (damage over time)",
+            "effect": "apply_status",
+            "value": "BLEEDING",
+            "price": 0,
+            "sprite": "blood_dagger.png"
+        },
+        "fire_bomb": {
+            "name": "Fire Bomb",
+            "type": "consumable",
+            "description": "Inflicts burning status (damage + healing reduction)",
+            "effect": "apply_status",
+            "value": "BURNING",
+            "price": 0,
+            "sprite": "fire_bomb.png"
+        },
+        "stun_grenade": {
+            "name": "Stun Grenade",
+            "type": "consumable",
+            "description": "Inflicts stunned status (skip turn)",
+            "effect": "apply_status",
+            "value": "STUNNED",
+            "price": 0,
+            "sprite": "stun_grenade.png"
+        },
+        "silence_powder": {
+            "name": "Silence Powder",
+            "type": "consumable",
+            "description": "Inflicts silenced status (can't use abilities)",
+            "effect": "apply_status",
+            "value": "SILENCED",
+            "price": 0,
+            "sprite": "silence_powder.png"
+        },
+        "protection_charm": {
+            "name": "Protection Charm",
+            "type": "consumable",
+            "description": "Inflicts protected status (damage reduction)",
+            "effect": "apply_status",
+            "value": "PROTECTED",
+            "price": 0,
+            "sprite": "protection_charm.png"
+        },
+        "regeneration_elixir": {
+            "name": "Regeneration Elixir",
+            "type": "consumable",
+            "description": "Inflicts regenerating status (healing over time)",
+            "effect": "apply_status",
+            "value": "REGENERATING",
+            "price": 0,
+            "sprite": "regeneration_elixir.png"
+        },
+        "strength_potion": {
+            "name": "Strength Potion",
+            "type": "consumable",
+            "description": "Inflicts strengthened status (attack boost)",
+            "effect": "apply_status",
+            "value": "STRENGTHENED",
+            "price": 0,
+            "sprite": "strength_potion.png"
+        },
+        "weakness_poison": {
+            "name": "Weakness Poison",
+            "type": "consumable",
+            "description": "Inflicts weakened status (attack reduction)",
+            "effect": "apply_status",
+            "value": "WEAKENED",
+            "price": 0,
+            "sprite": "weakness_poison.png"
+        },
+        "vulnerability_dust": {
+            "name": "Vulnerability Dust",
+            "type": "consumable",
+            "description": "Inflicts vulnerable status (takes more damage)",
+            "effect": "apply_status",
+            "value": "VULNERABLE",
+            "price": 0,
+            "sprite": "vulnerability_dust.png"
+        },
+        "resistance_armor": {
+            "name": "Resistance Armor",
+            "type": "consumable",
+            "description": "Inflicts resistant status (takes less damage)",
+            "effect": "apply_status",
+            "value": "RESISTANT",
+            "price": 0,
+            "sprite": "resistance_armor.png"
+        },
+        "shield_crystal": {
+            "name": "Shield Crystal",
+            "type": "consumable",
+            "description": "Inflicts shielded status (temporary HP barrier)",
+            "effect": "apply_status",
+            "value": "SHIELDED",
+            "price": 0,
+            "sprite": "shield_crystal.png"
+        },
+        "mark_rune": {
+            "name": "Mark Rune",
+            "type": "consumable",
+            "description": "Inflicts marked status (takes more damage from marked source)",
+            "effect": "apply_status",
+            "value": "MARKED",
+            "price": 0,
+            "sprite": "mark_rune.png"
+        }
+    },
+    "ui_settings": {
+        "colors": {
+            "primary": [0.2, 0.6, 1.0, 1.0],
+            "secondary": [0.8, 0.8, 0.8, 1.0],
+            "success": [0.2, 0.8, 0.2, 1.0],
+            "warning": [1.0, 0.8, 0.2, 1.0],
+            "danger": [0.8, 0.2, 0.2, 1.0],
+            "background": [0.1, 0.1, 0.1, 1.0],
+            "text": [1.0, 1.0, 1.0, 1.0]
+        },
+        "fonts": {
+            "title": "Roboto-Bold",
+            "body": "Roboto-Regular",
+            "button": "Roboto-Medium"
+        },
+        "sizes": {
+            "title": "48sp",
+            "subtitle": "24sp",
+            "body": "16sp",
+            "button": "18sp"
+        }
+    }
+} 

@@ -1,0 +1,128 @@
+{
+    "enemy_sprites": {
+        "baby_rat": "assets/images/creatures/rat.png",
+        "training_dummy": "assets/images/creatures/training_dummy.png",
+        "goblin": "assets/images/creatures/goblin00.png",
+        "goblin_king": "assets/images/creatures/goblin_king.png",
+        "rat": "assets/images/creatures/rat.png",
+        "wolf": "assets/images/creatures/bear00.png",
+        "bandit": "assets/images/creatures/goblin00.png",
+        "bat": "assets/images/creatures/Imp00.png",
+        "skeleton": "assets/images/creatures/goblin00.png",
+        "dark_elf": "assets/images/creatures/goblin00.png",
+        "frost_giant": "assets/images/creatures/bear00.png",
+        "young_dragon": "assets/images/creatures/bear00.png",
+        "baby_squirrel": "assets/images/creatures/squirrel.png",
+        "tiny_mushroom": "assets/images/creatures/mushroom_man.png"
+    },
+    "enemy_animations": {
+        "baby_rat": {
+            "idle": ["assets/images/creatures/rat.png"],
+            "attack": ["assets/images/creatures/rat.png"],
+            "hurt": ["assets/images/creatures/rat.png"]
+        },
+        "training_dummy": {
+            "idle": ["assets/images/creatures/training_dummy.png"],
+            "attack": ["assets/images/creatures/training_dummy.png"],
+            "hurt": ["assets/images/creatures/training_dummy.png"]
+        },
+        "goblin": {
+            "idle": [
+                "assets/images/creatures/goblin00.png",
+                "assets/images/creatures/Goblin01.png",
+                "assets/images/creatures/Goblin02.png"
+            ],
+            "attack": [
+                "assets/images/creatures/Goblin04.png",
+                "assets/images/creatures/Goblin06.png",
+                "assets/images/creatures/Goblin07.png"
+            ],
+            "hurt": [
+                "assets/images/creatures/Goblin08.png",
+                "assets/images/creatures/Goblin09.png"
+            ]
+        },
+        "goblin_king": {
+            "idle": ["assets/images/creatures/goblin_king.png"],
+            "attack": ["assets/images/creatures/goblin_king.png"],
+            "hurt": ["assets/images/creatures/goblin_king.png"]
+        },
+        "rat": {
+            "idle": ["assets/images/creatures/rat.png"],
+            "attack": ["assets/images/creatures/rat.png"],
+            "hurt": ["assets/images/creatures/rat.png"]
+        },
+        "wolf": {
+            "idle": ["assets/images/creatures/bear00.png"],
+            "attack": ["assets/images/creatures/bear00.png"],
+            "hurt": ["assets/images/creatures/bear00.png"]
+        },
+        "bandit": {
+            "idle": [
+                "assets/images/creatures/goblin00.png",
+                "assets/images/creatures/Goblin01.png"
+            ],
+            "attack": [
+                "assets/images/creatures/Goblin04.png",
+                "assets/images/creatures/Goblin06.png"
+            ],
+            "hurt": [
+                "assets/images/creatures/Goblin08.png",
+                "assets/images/creatures/Goblin09.png"
+            ]
+        },
+        "bat": {
+            "idle": ["assets/images/creatures/Imp00.png"],
+            "attack": ["assets/images/creatures/Imp00.png"],
+            "hurt": ["assets/images/creatures/Imp00.png"]
+        },
+        "skeleton": {
+            "idle": [
+                "assets/images/creatures/goblin00.png",
+                "assets/images/creatures/Goblin01.png"
+            ],
+            "attack": [
+                "assets/images/creatures/Goblin04.png",
+                "assets/images/creatures/Goblin06.png"
+            ],
+            "hurt": [
+                "assets/images/creatures/Goblin08.png",
+                "assets/images/creatures/Goblin09.png"
+            ]
+        },
+        "dark_elf": {
+            "idle": [
+                "assets/images/creatures/goblin00.png",
+                "assets/images/creatures/Goblin01.png"
+            ],
+            "attack": [
+                "assets/images/creatures/Goblin04.png",
+                "assets/images/creatures/Goblin06.png"
+            ],
+            "hurt": [
+                "assets/images/creatures/Goblin08.png",
+                "assets/images/creatures/Goblin09.png"
+            ]
+        },
+        "frost_giant": {
+            "idle": ["assets/images/creatures/bear00.png"],
+            "attack": ["assets/images/creatures/bear00.png"],
+            "hurt": ["assets/images/creatures/bear00.png"]
+        },
+        "young_dragon": {
+            "idle": ["assets/images/creatures/bear00.png"],
+            "attack": ["assets/images/creatures/bear00.png"],
+            "hurt": ["assets/images/creatures/bear00.png"]
+        },
+        "baby_squirrel": {
+            "idle": ["assets/images/creatures/squirrel.png"],
+            "attack": ["assets/images/creatures/squirrel.png"],
+            "hurt": ["assets/images/creatures/squirrel.png"]
+        },
+        "tiny_mushroom": {
+            "idle": ["assets/images/creatures/mushroom_man.png"],
+            "attack": ["assets/images/creatures/mushroom_man.png"],
+            "hurt": ["assets/images/creatures/mushroom_man.png"]
+        }
+    }
+} 
